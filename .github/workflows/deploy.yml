@@ -85,7 +85,7 @@ jobs:
         id: deployment3
         if: steps.deployment2.outcome == 'failure'
         uses: actions/deploy-pages@v4
-      # Tell Bing/Yandex/Seznam (IndexNow): every page on push, only pages whose content changed on scheduled runs.
+      # Tell Bing/Yandex/Seznam (IndexNow): every page on push or manual run, only pages whose content changed on scheduled runs.
       - name: Ping IndexNow
         continue-on-error: true
         env:
@@ -95,7 +95,7 @@ jobs:
           import glob, json, os, re, urllib.request
           host = open("dist/CNAME").read().strip()
           key = next(os.path.basename(f)[:-4] for f in glob.glob("dist/*.txt") if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(f)))
-          urls = open("dist/urls.txt" if os.environ["EVENT"] == "push" else "dist/changed-urls.txt").read().split()
+          urls = open("dist/urls.txt" if os.environ["EVENT"] in ("push", "workflow_dispatch") else "dist/changed-urls.txt").read().split()
           if not urls:
               raise SystemExit("no changed pages")
           body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls[:10000]}).encode()
