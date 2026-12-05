@@ -1,0 +1,822 @@
+{
+ "countries.html": {
+  "date": "2026-12-05",
+  "hash": "b02eaf856c3d6d7a"
+ },
+ "countries/afghanistan.html": {
+  "date": "2026-12-05",
+  "hash": "b58b904d6ff68469"
+ },
+ "countries/albania.html": {
+  "date": "2026-12-05",
+  "hash": "d7e33c1535b797f0"
+ },
+ "countries/algeria.html": {
+  "date": "2026-12-05",
+  "hash": "de670769e5f1f4ab"
+ },
+ "countries/andorra.html": {
+  "date": "2026-12-05",
+  "hash": "e9ef91a08b25c0cb"
+ },
+ "countries/angola.html": {
+  "date": "2026-12-05",
+  "hash": "14bd562215e7befb"
+ },
+ "countries/antigua-and-barbuda.html": {
+  "date": "2026-12-05",
+  "hash": "c269a69266964280"
+ },
+ "countries/argentina.html": {
+  "date": "2026-12-05",
+  "hash": "76d20dbb4446ba00"
+ },
+ "countries/armenia.html": {
+  "date": "2026-12-05",
+  "hash": "0214812eddb0ead2"
+ },
+ "countries/australia.html": {
+  "date": "2026-12-05",
+  "hash": "d70e0a3752a6e4da"
+ },
+ "countries/austria.html": {
+  "date": "2026-12-05",
+  "hash": "a4e7e7af2fa1822e"
+ },
+ "countries/azerbaijan.html": {
+  "date": "2026-12-05",
+  "hash": "63259ff8476381d2"
+ },
+ "countries/bahamas.html": {
+  "date": "2026-12-05",
+  "hash": "03b73ab10f295db4"
+ },
+ "countries/bahrain.html": {
+  "date": "2026-12-05",
+  "hash": "837a1853b68bb1af"
+ },
+ "countries/bangladesh.html": {
+  "date": "2026-12-05",
+  "hash": "7df933bbbec54979"
+ },
+ "countries/barbados.html": {
+  "date": "2026-12-05",
+  "hash": "627ec695ed21986a"
+ },
+ "countries/belarus.html": {
+  "date": "2026-12-05",
+  "hash": "8a2b3f4b9de14b2f"
+ },
+ "countries/belgium.html": {
+  "date": "2026-12-05",
+  "hash": "67771d04668b5193"
+ },
+ "countries/belize.html": {
+  "date": "2026-12-05",
+  "hash": "2955042d150f83b0"
+ },
+ "countries/benin.html": {
+  "date": "2026-12-05",
+  "hash": "aa0e12ccb787ee9c"
+ },
+ "countries/bhutan.html": {
+  "date": "2026-12-05",
+  "hash": "21c81e4fdac7a57a"
+ },
+ "countries/bolivia.html": {
+  "date": "2026-12-05",
+  "hash": "4ec0dc1b4e09b0d3"
+ },
+ "countries/bosnia-and-herzegovina.html": {
+  "date": "2026-12-05",
+  "hash": "9edef199ba1e3c24"
+ },
+ "countries/botswana.html": {
+  "date": "2026-12-05",
+  "hash": "b2c71cebccb48fc1"
+ },
+ "countries/brazil.html": {
+  "date": "2026-12-05",
+  "hash": "2e53483037202342"
+ },
+ "countries/brunei.html": {
+  "date": "2026-12-05",
+  "hash": "9f75fd0d5999b492"
+ },
+ "countries/bulgaria.html": {
+  "date": "2026-12-05",
+  "hash": "97df3c2012591c82"
+ },
+ "countries/burkina-faso.html": {
+  "date": "2026-12-05",
+  "hash": "46e66310e7341d74"
+ },
+ "countries/burundi.html": {
+  "date": "2026-12-05",
+  "hash": "1e7aebe9db96daa2"
+ },
+ "countries/cambodia.html": {
+  "date": "2026-12-05",
+  "hash": "d940ad977cbc8034"
+ },
+ "countries/cameroon.html": {
+  "date": "2026-12-05",
+  "hash": "7242291b84576e37"
+ },
+ "countries/canada.html": {
+  "date": "2026-12-05",
+  "hash": "34bdaac281f8466e"
+ },
+ "countries/cape-verde.html": {
+  "date": "2026-12-05",
+  "hash": "9cfe39d74f2e1452"
+ },
+ "countries/central-african-republic.html": {
+  "date": "2026-12-05",
+  "hash": "1ab78f5b2b25204e"
+ },
+ "countries/chad.html": {
+  "date": "2026-12-05",
+  "hash": "8210382591f685a8"
+ },
+ "countries/chile.html": {
+  "date": "2026-12-05",
+  "hash": "cb34c33212230c85"
+ },
+ "countries/china.html": {
+  "date": "2026-12-05",
+  "hash": "63518b1dd76eb5e7"
+ },
+ "countries/colombia.html": {
+  "date": "2026-12-05",
+  "hash": "4c25452d43c3608d"
+ },
+ "countries/comoros.html": {
+  "date": "2026-12-05",
+  "hash": "87f1271d29976d59"
+ },
+ "countries/costa-rica.html": {
+  "date": "2026-12-05",
+  "hash": "837f4a90add906cf"
+ },
+ "countries/cote-d-ivoire.html": {
+  "date": "2026-12-05",
+  "hash": "9084b562f2a607d3"
+ },
+ "countries/croatia.html": {
+  "date": "2026-12-05",
+  "hash": "fb6d1f2c57a4d5ca"
+ },
+ "countries/cuba.html": {
+  "date": "2026-12-05",
+  "hash": "4e43b224a02588d4"
+ },
+ "countries/cyprus.html": {
+  "date": "2026-12-05",
+  "hash": "01d1dd00ac106219"
+ },
+ "countries/czechia.html": {
+  "date": "2026-12-05",
+  "hash": "b2574135b5e98848"
+ },
+ "countries/denmark.html": {
+  "date": "2026-12-05",
+  "hash": "c8c0b29955756b65"
+ },
+ "countries/djibouti.html": {
+  "date": "2026-12-05",
+  "hash": "ce28b9931adcd513"
+ },
+ "countries/dominica.html": {
+  "date": "2026-12-05",
+  "hash": "fa58264eb9d3bb0e"
+ },
+ "countries/dominican-republic.html": {
+  "date": "2026-12-05",
+  "hash": "6b2d26b94dbd186e"
+ },
+ "countries/dr-congo.html": {
+  "date": "2026-12-05",
+  "hash": "fe3f79dfd5b5fc6f"
+ },
+ "countries/ecuador.html": {
+  "date": "2026-12-05",
+  "hash": "a5904f41c142f28a"
+ },
+ "countries/egypt.html": {
+  "date": "2026-12-05",
+  "hash": "23306f91a8ce5b4e"
+ },
+ "countries/el-salvador.html": {
+  "date": "2026-12-05",
+  "hash": "91eccb5c16b5d26d"
+ },
+ "countries/equatorial-guinea.html": {
+  "date": "2026-12-05",
+  "hash": "7db0a326e35fbef2"
+ },
+ "countries/eritrea.html": {
+  "date": "2026-12-05",
+  "hash": "06d4c4e15048df99"
+ },
+ "countries/estonia.html": {
+  "date": "2026-12-05",
+  "hash": "b921764e28d8e94a"
+ },
+ "countries/eswatini.html": {
+  "date": "2026-12-05",
+  "hash": "6c886bfb77399119"
+ },
+ "countries/ethiopia.html": {
+  "date": "2026-12-05",
+  "hash": "d00d8bb224b89313"
+ },
+ "countries/fiji.html": {
+  "date": "2026-12-05",
+  "hash": "eb75ef560f2a1a38"
+ },
+ "countries/finland.html": {
+  "date": "2026-12-05",
+  "hash": "1b20cf10c20ae6f0"
+ },
+ "countries/france.html": {
+  "date": "2026-12-05",
+  "hash": "c239ba7f9c297a58"
+ },
+ "countries/gabon.html": {
+  "date": "2026-12-05",
+  "hash": "ea552f71b2ae9f58"
+ },
+ "countries/gambia.html": {
+  "date": "2026-12-05",
+  "hash": "26ffa4437a9b00bd"
+ },
+ "countries/georgia.html": {
+  "date": "2026-12-05",
+  "hash": "1412f26c6c6966b5"
+ },
+ "countries/germany.html": {
+  "date": "2026-12-05",
+  "hash": "8105740dc24d882a"
+ },
+ "countries/ghana.html": {
+  "date": "2026-12-05",
+  "hash": "9220cf8e2a0bba77"
+ },
+ "countries/greece.html": {
+  "date": "2026-12-05",
+  "hash": "4401c202202c869f"
+ },
+ "countries/grenada.html": {
+  "date": "2026-12-05",
+  "hash": "b7de398b8070c7ad"
+ },
+ "countries/guatemala.html": {
+  "date": "2026-12-05",
+  "hash": "21d1e1896dedb671"
+ },
+ "countries/guinea-bissau.html": {
+  "date": "2026-12-05",
+  "hash": "4bf33cb7c2fa9481"
+ },
+ "countries/guinea.html": {
+  "date": "2026-12-05",
+  "hash": "bee07054f480a9fd"
+ },
+ "countries/guyana.html": {
+  "date": "2026-12-05",
+  "hash": "49ad0a443acc7774"
+ },
+ "countries/haiti.html": {
+  "date": "2026-12-05",
+  "hash": "592922a6f27608e7"
+ },
+ "countries/honduras.html": {
+  "date": "2026-12-05",
+  "hash": "7485d1e9d2b0403e"
+ },
+ "countries/hong-kong.html": {
+  "date": "2026-12-05",
+  "hash": "4207d6adba320b27"
+ },
+ "countries/hungary.html": {
+  "date": "2026-12-05",
+  "hash": "ec733af055bb8ee3"
+ },
+ "countries/iceland.html": {
+  "date": "2026-12-05",
+  "hash": "a113f12613d3f389"
+ },
+ "countries/india.html": {
+  "date": "2026-12-05",
+  "hash": "561533e5d55bf72c"
+ },
+ "countries/indonesia.html": {
+  "date": "2026-12-05",
+  "hash": "672cd87a2e0673a8"
+ },
+ "countries/iran.html": {
+  "date": "2026-12-05",
+  "hash": "1acc5bb037051e9b"
+ },
+ "countries/iraq.html": {
+  "date": "2026-12-05",
+  "hash": "f1f8c57d0e53f91c"
+ },
+ "countries/ireland.html": {
+  "date": "2026-12-05",
+  "hash": "9a7c91c5f890542c"
+ },
+ "countries/israel.html": {
+  "date": "2026-12-05",
+  "hash": "0a6866066ddb5442"
+ },
+ "countries/italy.html": {
+  "date": "2026-12-05",
+  "hash": "a7084cf0a12eb370"
+ },
+ "countries/jamaica.html": {
+  "date": "2026-12-05",
+  "hash": "082f4421468d2862"
+ },
+ "countries/japan.html": {
+  "date": "2026-12-05",
+  "hash": "bcdf6fda8e06609e"
+ },
+ "countries/jordan.html": {
+  "date": "2026-12-05",
+  "hash": "4e507a161be04284"
+ },
+ "countries/kazakhstan.html": {
+  "date": "2026-12-05",
+  "hash": "0e2dd0c961e126be"
+ },
+ "countries/kenya.html": {
+  "date": "2026-12-05",
+  "hash": "c83b0da1e44d368a"
+ },
+ "countries/kiribati.html": {
+  "date": "2026-12-05",
+  "hash": "f8e009c7b74ee7cc"
+ },
+ "countries/kosovo.html": {
+  "date": "2026-12-05",
+  "hash": "95240cc1ef7ee120"
+ },
+ "countries/kuwait.html": {
+  "date": "2026-12-05",
+  "hash": "8bc9bbc3ca897f2b"
+ },
+ "countries/kyrgyzstan.html": {
+  "date": "2026-12-05",
+  "hash": "5007379104360323"
+ },
+ "countries/laos.html": {
+  "date": "2026-12-05",
+  "hash": "e39bc5f137f23d4b"
+ },
+ "countries/latvia.html": {
+  "date": "2026-12-05",
+  "hash": "08b62a859a0c133c"
+ },
+ "countries/lebanon.html": {
+  "date": "2026-12-05",
+  "hash": "c444e8c760edfcb5"
+ },
+ "countries/lesotho.html": {
+  "date": "2026-12-05",
+  "hash": "4d89d9889f5b3667"
+ },
+ "countries/liberia.html": {
+  "date": "2026-12-05",
+  "hash": "13b0f32bf026b1d5"
+ },
+ "countries/libya.html": {
+  "date": "2026-12-05",
+  "hash": "b69a3c8d8fdcc1d1"
+ },
+ "countries/liechtenstein.html": {
+  "date": "2026-12-05",
+  "hash": "6f99588f41c1f79c"
+ },
+ "countries/lithuania.html": {
+  "date": "2026-12-05",
+  "hash": "5cbaaff4d2fff447"
+ },
+ "countries/luxembourg.html": {
+  "date": "2026-12-05",
+  "hash": "31ea5a7248b01b85"
+ },
+ "countries/macau.html": {
+  "date": "2026-12-05",
+  "hash": "4796cce4f93dedc1"
+ },
+ "countries/madagascar.html": {
+  "date": "2026-12-05",
+  "hash": "d82a0cf7b81a7f82"
+ },
+ "countries/malawi.html": {
+  "date": "2026-12-05",
+  "hash": "8887635cf19f8562"
+ },
+ "countries/malaysia.html": {
+  "date": "2026-12-05",
+  "hash": "24589990b0b3b928"
+ },
+ "countries/maldives.html": {
+  "date": "2026-12-05",
+  "hash": "6b8194ba947ad33c"
+ },
+ "countries/mali.html": {
+  "date": "2026-12-05",
+  "hash": "1ca22f1dc612deea"
+ },
+ "countries/malta.html": {
+  "date": "2026-12-05",
+  "hash": "3809915ce84f0f6a"
+ },
+ "countries/marshall-islands.html": {
+  "date": "2026-12-05",
+  "hash": "73bca26773db16b8"
+ },
+ "countries/mauritania.html": {
+  "date": "2026-12-05",
+  "hash": "b581d5443c1de0b2"
+ },
+ "countries/mauritius.html": {
+  "date": "2026-12-05",
+  "hash": "40de8940a2f7afcb"
+ },
+ "countries/mexico.html": {
+  "date": "2026-12-05",
+  "hash": "e61b954ce40346ba"
+ },
+ "countries/micronesia.html": {
+  "date": "2026-12-05",
+  "hash": "0837e37fb17ddf71"
+ },
+ "countries/moldova.html": {
+  "date": "2026-12-05",
+  "hash": "bd3c4188a7c703e0"
+ },
+ "countries/monaco.html": {
+  "date": "2026-12-05",
+  "hash": "24a055b98d276fda"
+ },
+ "countries/mongolia.html": {
+  "date": "2026-12-05",
+  "hash": "d8c30966e435aa01"
+ },
+ "countries/montenegro.html": {
+  "date": "2026-12-05",
+  "hash": "25b74bfbca0d2958"
+ },
+ "countries/morocco.html": {
+  "date": "2026-12-05",
+  "hash": "f8f8183a730b2f6e"
+ },
+ "countries/mozambique.html": {
+  "date": "2026-12-05",
+  "hash": "104665eac0923162"
+ },
+ "countries/myanmar.html": {
+  "date": "2026-12-05",
+  "hash": "f34dc86752e74f6a"
+ },
+ "countries/namibia.html": {
+  "date": "2026-12-05",
+  "hash": "7bd8c208438b080c"
+ },
+ "countries/nauru.html": {
+  "date": "2026-12-05",
+  "hash": "d87186d1ee01865c"
+ },
+ "countries/nepal.html": {
+  "date": "2026-12-05",
+  "hash": "f08f5abc2375db03"
+ },
+ "countries/netherlands.html": {
+  "date": "2026-12-05",
+  "hash": "796905e22983886f"
+ },
+ "countries/new-zealand.html": {
+  "date": "2026-12-05",
+  "hash": "afe37db938dae7fe"
+ },
+ "countries/nicaragua.html": {
+  "date": "2026-12-05",
+  "hash": "be6bce4c9db9fa72"
+ },
+ "countries/niger.html": {
+  "date": "2026-12-05",
+  "hash": "6bc0a5bb9b008e73"
+ },
+ "countries/nigeria.html": {
+  "date": "2026-12-05",
+  "hash": "d574769f4f6943b7"
+ },
+ "countries/north-korea.html": {
+  "date": "2026-12-05",
+  "hash": "96fb52cfc3315013"
+ },
+ "countries/north-macedonia.html": {
+  "date": "2026-12-05",
+  "hash": "69dfe50d94235540"
+ },
+ "countries/norway.html": {
+  "date": "2026-12-05",
+  "hash": "71f2d23bb8ef1cf9"
+ },
+ "countries/oman.html": {
+  "date": "2026-12-05",
+  "hash": "23a528b5c15cb100"
+ },
+ "countries/pakistan.html": {
+  "date": "2026-12-05",
+  "hash": "0f0871226ac30d6f"
+ },
+ "countries/palau.html": {
+  "date": "2026-12-05",
+  "hash": "ab0bb361ce560ba8"
+ },
+ "countries/palestine.html": {
+  "date": "2026-12-05",
+  "hash": "ac49012e19b6d04b"
+ },
+ "countries/panama.html": {
+  "date": "2026-12-05",
+  "hash": "19442707b8505597"
+ },
+ "countries/papua-new-guinea.html": {
+  "date": "2026-12-05",
+  "hash": "7043c8f0d56b4af0"
+ },
+ "countries/paraguay.html": {
+  "date": "2026-12-05",
+  "hash": "d4be6d194b56fc6c"
+ },
+ "countries/peru.html": {
+  "date": "2026-12-05",
+  "hash": "3d811d15d3275ed2"
+ },
+ "countries/philippines.html": {
+  "date": "2026-12-05",
+  "hash": "297f1968c97da0cf"
+ },
+ "countries/poland.html": {
+  "date": "2026-12-05",
+  "hash": "08e996d9fa29f899"
+ },
+ "countries/portugal.html": {
+  "date": "2026-12-05",
+  "hash": "c70ef0fb8f1104ef"
+ },
+ "countries/qatar.html": {
+  "date": "2026-12-05",
+  "hash": "7a618b6e19eb2a54"
+ },
+ "countries/republic-of-the-congo.html": {
+  "date": "2026-12-05",
+  "hash": "46457ca1c5e856d5"
+ },
+ "countries/romania.html": {
+  "date": "2026-12-05",
+  "hash": "2f3317e9b68fa9ce"
+ },
+ "countries/russia.html": {
+  "date": "2026-12-05",
+  "hash": "d4f0abf6a07c637d"
+ },
+ "countries/rwanda.html": {
+  "date": "2026-12-05",
+  "hash": "d5c4ab4bc424d362"
+ },
+ "countries/saint-kitts-and-nevis.html": {
+  "date": "2026-12-05",
+  "hash": "015253557e2f15bb"
+ },
+ "countries/saint-lucia.html": {
+  "date": "2026-12-05",
+  "hash": "de3bc3a495b551f9"
+ },
+ "countries/saint-vincent-and-the-grenadines.html": {
+  "date": "2026-12-05",
+  "hash": "1066f80b36dc6be4"
+ },
+ "countries/samoa.html": {
+  "date": "2026-12-05",
+  "hash": "9819e67b115c27f1"
+ },
+ "countries/san-marino.html": {
+  "date": "2026-12-05",
+  "hash": "1e401b7e5a18bf47"
+ },
+ "countries/sao-tome-and-principe.html": {
+  "date": "2026-12-05",
+  "hash": "07c97c11923c7a20"
+ },
+ "countries/saudi-arabia.html": {
+  "date": "2026-12-05",
+  "hash": "c399118dd5ba345a"
+ },
+ "countries/senegal.html": {
+  "date": "2026-12-05",
+  "hash": "e3f68f1ebd93cfbe"
+ },
+ "countries/serbia.html": {
+  "date": "2026-12-05",
+  "hash": "bb1088ffe35b81f7"
+ },
+ "countries/seychelles.html": {
+  "date": "2026-12-05",
+  "hash": "1beb630cbdad48a7"
+ },
+ "countries/sierra-leone.html": {
+  "date": "2026-12-05",
+  "hash": "7e8e9f4a9a15a119"
+ },
+ "countries/singapore.html": {
+  "date": "2026-12-05",
+  "hash": "b7a5b3b486ece0b7"
+ },
+ "countries/slovakia.html": {
+  "date": "2026-12-05",
+  "hash": "61eba58bf90f6eb9"
+ },
+ "countries/slovenia.html": {
+  "date": "2026-12-05",
+  "hash": "95d1f528d97e94a5"
+ },
+ "countries/solomon-islands.html": {
+  "date": "2026-12-05",
+  "hash": "aed5c26e6cc8cd85"
+ },
+ "countries/somalia.html": {
+  "date": "2026-12-05",
+  "hash": "e23f9e8e3d8d1497"
+ },
+ "countries/south-africa.html": {
+  "date": "2026-12-05",
+  "hash": "bce07f69f1338876"
+ },
+ "countries/south-korea.html": {
+  "date": "2026-12-05",
+  "hash": "28fe87c4c4c25bbd"
+ },
+ "countries/south-sudan.html": {
+  "date": "2026-12-05",
+  "hash": "c3904194563571c9"
+ },
+ "countries/spain.html": {
+  "date": "2026-12-05",
+  "hash": "bce50b2775d2c2bd"
+ },
+ "countries/sri-lanka.html": {
+  "date": "2026-12-05",
+  "hash": "683eca4b205a68e3"
+ },
+ "countries/sudan.html": {
+  "date": "2026-12-05",
+  "hash": "ac2ab7c00b59c812"
+ },
+ "countries/suriname.html": {
+  "date": "2026-12-05",
+  "hash": "4ca851ea3d41e960"
+ },
+ "countries/sweden.html": {
+  "date": "2026-12-05",
+  "hash": "e94a2bea0d629b31"
+ },
+ "countries/switzerland.html": {
+  "date": "2026-12-05",
+  "hash": "446b1a1188b20059"
+ },
+ "countries/syria.html": {
+  "date": "2026-12-05",
+  "hash": "1193b132e30b3536"
+ },
+ "countries/taiwan.html": {
+  "date": "2026-12-05",
+  "hash": "9ca269daa49ee3de"
+ },
+ "countries/tajikistan.html": {
+  "date": "2026-12-05",
+  "hash": "be2cf21d6d7a680e"
+ },
+ "countries/tanzania.html": {
+  "date": "2026-12-05",
+  "hash": "3e356be384b4fd4e"
+ },
+ "countries/thailand.html": {
+  "date": "2026-12-05",
+  "hash": "bbe94aab0cf6fe33"
+ },
+ "countries/timor-leste.html": {
+  "date": "2026-12-05",
+  "hash": "8f61833c7b41d6a1"
+ },
+ "countries/togo.html": {
+  "date": "2026-12-05",
+  "hash": "801aacd021fc0b8f"
+ },
+ "countries/tonga.html": {
+  "date": "2026-12-05",
+  "hash": "c8403cddb41d59b7"
+ },
+ "countries/trinidad-and-tobago.html": {
+  "date": "2026-12-05",
+  "hash": "0e7ef83da0dcfed4"
+ },
+ "countries/tunisia.html": {
+  "date": "2026-12-05",
+  "hash": "56cc7f9d9dabd84d"
+ },
+ "countries/turkey.html": {
+  "date": "2026-12-05",
+  "hash": "81623d2318e4349e"
+ },
+ "countries/turkmenistan.html": {
+  "date": "2026-12-05",
+  "hash": "8f16650e848f7e39"
+ },
+ "countries/tuvalu.html": {
+  "date": "2026-12-05",
+  "hash": "f77f0f83041e9e3f"
+ },
+ "countries/uganda.html": {
+  "date": "2026-12-05",
+  "hash": "9e2acb3a4dcefb41"
+ },
+ "countries/ukraine.html": {
+  "date": "2026-12-05",
+  "hash": "fbf966c8ea5e11ef"
+ },
+ "countries/united-arab-emirates.html": {
+  "date": "2026-12-05",
+  "hash": "c750116352810479"
+ },
+ "countries/united-kingdom.html": {
+  "date": "2026-12-05",
+  "hash": "613f2d4efae48716"
+ },
+ "countries/united-states.html": {
+  "date": "2026-12-05",
+  "hash": "8346e273d3f2a538"
+ },
+ "countries/uruguay.html": {
+  "date": "2026-12-05",
+  "hash": "e938a70038d544f8"
+ },
+ "countries/uzbekistan.html": {
+  "date": "2026-12-05",
+  "hash": "85c7b606b7680528"
+ },
+ "countries/vanuatu.html": {
+  "date": "2026-12-05",
+  "hash": "ab43539746d491a8"
+ },
+ "countries/vatican-city.html": {
+  "date": "2026-12-05",
+  "hash": "1df361b6432849ab"
+ },
+ "countries/venezuela.html": {
+  "date": "2026-12-05",
+  "hash": "fd3e6241ddfaeb52"
+ },
+ "countries/vietnam.html": {
+  "date": "2026-12-05",
+  "hash": "8cd64f122bf71b5f"
+ },
+ "countries/yemen.html": {
+  "date": "2026-12-05",
+  "hash": "5c967d02b49f7a48"
+ },
+ "countries/zambia.html": {
+  "date": "2026-12-05",
+  "hash": "86abde6c82479643"
+ },
+ "countries/zimbabwe.html": {
+  "date": "2026-12-05",
+  "hash": "efb60508959294db"
+ },
+ "fees.html": {
+  "date": "2026-12-05",
+  "hash": "cf63ae5234126594"
+ },
+ "index.html": {
+  "date": "2026-12-05",
+  "hash": "6e1d0fdd0f6407d8"
+ },
+ "referral-program.html": {
+  "date": "2026-12-05",
+  "hash": "6ebe9df2908f95ef"
+ },
+ "sign-up.html": {
+  "date": "2026-12-05",
+  "hash": "50b5c524b77b5408"
+ },
+ "virtual-vs-physical-card.html": {
+  "date": "2026-12-05",
+  "hash": "17bd09a218cf3002"
+ }
+}

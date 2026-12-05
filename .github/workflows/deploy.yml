@@ -1,0 +1,104 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 5 * * *'   # re-read RedotPay's country lists and watched help center articles daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url || steps.deployment3.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Pillow (share images)
+        run: pip install pillow==11.3.0
+      - name: Build site
+        run: python3 build.py
+        timeout-minutes: 10
+      # A watched help center article (fees, referral rules, card rules...) changed: the site's text may be out of date.
+      - name: Open an issue if RedotPay changed a help center article
+        if: hashFiles('facts-changed.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "These RedotPay help center articles changed since the last build. Check that the site's text still matches."
+            echo "The country lists are read live, so list changes are already on the site."
+            echo
+            cat facts-changed.txt
+          } > body.md
+          gh issue create -R "$GITHUB_REPOSITORY" --title "RedotPay help center changed ($(date -u +%Y-%m-%d))" --body-file body.md
+      # Keep the facts snapshot (fallback if the help center is down) and the per-page lastmod dates.
+      - name: Commit data snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/facts.json data/lastmod.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "Facts snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+            git pull --rebase --autostash -q origin main || true
+          done
+          exit 1
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      # GitHub sometimes doesn't list the just-uploaded artifact yet ("No artifacts named github-pages").
+      # Try the deploy up to three times, waiting in between.
+      - name: Deploy
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before second deploy attempt
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 20
+      - name: Deploy (second attempt)
+        id: deployment2
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before third deploy attempt
+        if: steps.deployment2.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (third attempt)
+        id: deployment3
+        if: steps.deployment2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      # Tell Bing/Yandex/Seznam (IndexNow): every page on push, only pages whose content changed on scheduled runs.
+      - name: Ping IndexNow
+        continue-on-error: true
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, re, urllib.request
+          host = open("dist/CNAME").read().strip()
+          key = next(os.path.basename(f)[:-4] for f in glob.glob("dist/*.txt") if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(f)))
+          urls = open("dist/urls.txt" if os.environ["EVENT"] == "push" else "dist/changed-urls.txt").read().split()
+          if not urls:
+              raise SystemExit("no changed pages")
+          body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          print(len(urls), "URLs:", urllib.request.urlopen(req, timeout=30).status)
+          PY
