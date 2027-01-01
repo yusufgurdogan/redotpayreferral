@@ -1,7 +1,7 @@
 {
  "countries.html": {
-  "date": "2026-12-05",
-  "hash": "b02eaf856c3d6d7a"
+  "date": "2027-01-01",
+  "hash": "f42fbe83b3898a89"
  },
  "countries/afghanistan.html": {
   "date": "2026-12-05",
@@ -800,23 +800,23 @@
   "hash": "efb60508959294db"
  },
  "fees.html": {
-  "date": "2026-12-05",
-  "hash": "cf63ae5234126594"
+  "date": "2027-01-01",
+  "hash": "cf69b467be49b47c"
  },
  "index.html": {
-  "date": "2026-12-05",
-  "hash": "6e1d0fdd0f6407d8"
+  "date": "2027-01-01",
+  "hash": "e4119a67ac604f39"
  },
  "referral-program.html": {
-  "date": "2026-12-05",
-  "hash": "6ebe9df2908f95ef"
+  "date": "2027-01-01",
+  "hash": "8bdcff3674237403"
  },
  "sign-up.html": {
-  "date": "2026-12-05",
-  "hash": "50b5c524b77b5408"
+  "date": "2027-01-01",
+  "hash": "d1bb8084633859e4"
  },
  "virtual-vs-physical-card.html": {
-  "date": "2026-12-05",
-  "hash": "17bd09a218cf3002"
+  "date": "2027-01-01",
+  "hash": "e2b1269bb9f367f0"
  }
 }
